@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# Claude Code local state
+.claude/settings.local.json
+.claude/worktrees/
+.claude/agent-memory-local/
+
+# Disposable intermediates
+.tmp/*
+!.tmp/.gitkeep
+
+# Python / Node
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
